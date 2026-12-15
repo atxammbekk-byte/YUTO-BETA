@@ -538,7 +538,7 @@ img {
 	background: #292722;
 	color: #F5F1EA;
 	padding: 0 5rem 0 5rem;
-
+	
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
@@ -547,10 +547,6 @@ img {
 .footer h2 {
 	font-size: 1.5rem;
 	letter-spacing: 0.125rem;
-}
-
-.footer h2 span {
-	color: #C5A982;
 }
 
 .footer p {
