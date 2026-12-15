@@ -7,16 +7,6 @@ let splide = new Splide('.splide', {
 
 splide.mount()
 
-window.onload = function () {
-    location.reload();
-};
-
-if (!sessionStorage.getItem("visited")) {
-    sessionStorage.setItem("visited", "true");
-    location.reload();
-}
-
-
 document.addEventListener("DOMContentLoaded", () => {
 
     const filterButtons = document.querySelectorAll(".filter-btn");
