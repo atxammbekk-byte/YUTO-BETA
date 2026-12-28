@@ -1,11 +1,11 @@
-// let splide = new Splide('.splide', {
-//   type: 'loop',
-//   perPage: 3,
-//   focus: 'center',
-//   autoplay: true,
-// })
+let splide = new Splide('.splide', {
+  type: 'loop',
+  perPage: 3,
+  focus: 'center',
+  autoplay: true,
+})
 
-// splide.mount()
+splide.mount()
 
 const filterBtn = document.querySelectorAll(".filter-btn")
 const cards = document.querySelectorAll(".pr-card")
