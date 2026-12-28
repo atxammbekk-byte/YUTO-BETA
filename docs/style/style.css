@@ -406,26 +406,32 @@ img {
 	line-height: 1.6;
 }
 
-.project-top {
+.filters {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 0.7rem;
 	margin-bottom: 2rem;
 }
 
-.project-top a {
+.filters button {
 	display: flex;
 	align-items: center;
 	justify-content: center;
 	padding: 0.5rem 1rem;
 	border-radius: 2rem;
+	border: 0;
 	background-color: #858078;
 	color: var(--color-white);
 	transition: 0.3s ease;
 }
 
-.project-top a:hover {
-	background-color: var(--project-accent);
+.filter-btn.active {
+    background-color: #292722;
+    color: white;
+}
+
+.hide{
+	display: none;
 }
 
 .project-bottom {

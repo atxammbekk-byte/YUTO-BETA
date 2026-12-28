@@ -191,17 +191,17 @@
 					<p>Har bir loyiha — did, mahorat va mukammallik uyg‘unligi.</p>
 				</div>
 
-				<div class="project-top">
-					<a href="#">All</a>
-					<a href="#">Mehmonxona</a>
-					<a href="#">Yotoqxona</a>
-					<a href="#">Oshxona</a>
-					<a href="#">Office</a>
+				<div class="filters">
+					<button class="filter-btn active" data-filter="all">All</button>
+					<button class="filter-btn" data-filter="mehmonxona">Mehmonxona</button>
+					<button class="filter-btn" data-filter="yotoqxona">Yotoqxona</button>
+					<button class="filter-btn" data-filter="oshxona">Oshxona</button>
+					<button class="filter-btn" data-filter="office">Office</button>
 				</div>
 
 				<div class="project-bottom">
-					<div class="pr-card">
-						<img src="./imges/mehmonxona.webp" alt="mehmonhona" /> <br />
+					<div class="pr-card" data-category="mehmonxona">
+						<img src="./imges/mehmonxona.webp" alt="mehmonxona" /> <br />
 						<h3>01 — Mehmonxona</h3>
 						<small>Mehmonxona · Qulaylik va nafislik</small>
 						<div class="pr-card-center">
@@ -209,7 +209,7 @@
 							<a href="#">Batafsil.</a>
 						</div>
 					</div>
-					<div class="pr-card">
+					<div class="pr-card" data-category="yotoqxona">
 						<img src="./imges/yotoqxona.jpg" alt="yotoqxona" /> <br />
 						<h3>02 — Yotoqxona</h3>
 						<small>Yotoqxona · Osudalik va qulaylik</small>
@@ -218,7 +218,7 @@
 							<a href="#">Batafsil.</a>
 						</div>
 					</div>
-					<div class="pr-card">
+					<div class="pr-card" data-category="oshxona">
 						<img src="./imges/oshxona.jpg" alt="oshxona" /> <br />
 						<h3>Oshxona</h3>
 						<small>Oshxona · Did va funksionallik</small>
@@ -227,7 +227,7 @@
 							<a href="#">Batafsil.</a>
 						</div>
 					</div>
-					<div class="pr-card">
+					<div class="pr-card" data-category="office">
 						<img src="./imges/office.jpg" alt="office" /> <br />
 						<h3>Office</h3>
 						<small>Office · Zamonaviy ish muhiti</small>
